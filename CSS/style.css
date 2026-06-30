@@ -1,0 +1,477 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margins */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 3. Enable smoother keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+/* 4. Improve text rendering */
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 5. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 6. Inherit fonts for form elements */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 7. Prevent text overflow */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* 8. Improve text wrapping */
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+/* 9. Create a root stacking context */
+#root,
+#__next {
+    isolation: isolate;
+}
+
+
+body{
+
+    background:#202124;
+    color:white;
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+
+header{
+
+    display:flex;
+    justify-content:flex-end;
+    padding:18px 25px;
+
+}
+.top-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-links{
+    display:flex;
+    gap:18px;
+}
+
+.nav-icons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.nav-links a{
+
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+
+}
+
+.nav-links a:hover{
+
+    text-decoration:underline;
+
+}
+
+.top-icon{
+
+    width:34px;
+    height:34px;
+    cursor:pointer;
+    padding: 8px;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+    background-color: 0.3s ease;
+
+}
+.top-icon:hover{
+    transform: scale(1.15);
+    background: #3c4043;
+}
+
+.profile{
+
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:#455A64;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:17px;
+
+}
+.profile:hover{
+    transform: scale(1.08);
+    background: #607d8b;
+}
+
+/* ---------------- Main ---------------- */
+
+main{
+
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    margin-top:20px;
+
+}
+
+.logo{
+
+    width:330px;
+
+    margin-bottom:25px;
+
+}
+
+/* Share */
+
+.share-btn{
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:#303134;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.share-btn img{
+
+    width:18px;
+
+}
+
+
+
+.search-box{
+
+    width:700px;
+
+    height:60px;
+
+    background:#5f6368;
+    
+
+    border-radius:50px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding: 10px;
+
+}
+.search-box:hover{
+    background-color: #696e72;
+}
+
+
+.left-icon{
+
+    width:32px;
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 5px;
+    transition: transform 0.3s ease
+     background-color 0.3s ease;
+
+}
+.left-icon:hover{
+    transform: scale(1.15);
+    background: #80868b;
+}
+
+.search-box input{
+
+    flex:1;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    font-size:18px;
+
+    padding:0 20px;
+
+}
+
+.right-icons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.right-icons img{
+
+    width:32px;
+    cursor:pointer;
+    padding:5px;
+    border-radius:50%;
+    transition:
+        transform .3s ease,
+        background-color .3s ease;
+}
+
+.right-icons img:hover{
+
+    transform:scale(1.15);
+
+    background:#80868b;
+
+}
+
+.right-icons button{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:#70757a;
+
+    border:none;
+
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+    
+
+}
+.right-icons button{
+
+    transition:
+        transform .3s ease,
+        background-color .3s ease;
+
+}
+.right-icons button:hover{
+
+    transform:scale(1.05);
+
+    background:#8a8d91;
+
+}
+
+.right-icons button img{
+
+    width:18px;
+
+}
+
+/* Buttons */
+
+.buttons{
+
+    margin-top:30px;
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.buttons button{
+
+    background:#303134;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    cursor:pointer;
+     
+}
+
+.buttons button:hover{
+
+    border:1px solid #5f6368;
+
+}
+
+/* Language */
+
+.language{
+
+    margin-top:40px;
+
+    font-size:14px;
+
+}
+
+.language a{
+
+    color:#8ab4f8;
+
+    margin-left:6px;
+
+    text-decoration: none;
+
+}
+
+.language a{
+
+    color:#8ab4f8;
+
+    margin-left:6px;
+
+    text-decoration:none;
+
+    transition:color .3s ease;
+
+}
+
+.language a:hover{
+
+    text-decoration:underline;
+
+    color:#aecbfa;
+
+}
+
+/* Footer */
+
+footer{
+
+    width:100%;
+
+    background:#171717;
+
+}
+
+.country{
+
+    padding:15px 30px;
+
+    border-bottom:1px solid #3c4043;
+
+}
+
+.footer-links{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 30px;
+
+}
+
+.footer-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-right:20px;
+
+    font-size:14px;
+
+}
+
+.footer-links .center{
+
+    font-size:14px;
+
+}
+
+.left,
+.right{
+
+    display:flex;
+
+}
